@@ -8,7 +8,7 @@ This organisation page and repository have been archived and remain available as
 
 You are welcome to continue using the materials under the licence described below. Please be aware that software versions, commands, external links and instructions may become outdated.
 
-For an overview of the courses and materials available in this repository, please visit the [index page](index.md).
+For an overview of the courses and materials available in this repository, please visit the [index page](https://github.com/WCSCourses/index).
 
 ## Citing and Re-using Course Material
 
